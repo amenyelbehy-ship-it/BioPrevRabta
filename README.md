@@ -1,5 +1,4 @@
 # BioPrevRabta – Application de gestion de la maintenance biomédicale
-
 ## 1. Présentation du projet
 
 **BioPrev** est une application web destinée à faciliter la gestion et le suivi de la maintenance des équipements biomédicaux au sein des établissements de santé.
@@ -51,7 +50,6 @@ L'application est organisée autour de plusieurs modules :
 ### Gestion des procédures
 - Consultation des procédures techniques.
 - Organisation des documents liés à la maintenance.
-
 ## 4. Technologies utilisées
 
 Le projet utilise les technologies suivantes :
@@ -65,12 +63,22 @@ Le projet utilise les technologies suivantes :
 | Vite | Serveur de développement et compilation |
 | Node.js | Environnement d'exécution |
 | npm | Gestion des dépendances |
+## 5.Choix technologique : pourquoi React ?
 
-## 5. Architecture du projet
+BioPrev est une application de gestion de la maintenance des équipements biomédicaux. J'ai choisi **React** (avec **Vite**) pour les raisons suivantes :
+
+- **Une interface faite de modules réutilisables** : l'application se découpe naturellement en composants indépendants (tableau de bord, équipements, calendrier, signalement de panne, suivi des réparations, espace prestataire, QR code, étiquettes d'état). Chaque composant est un fichier séparé, plus simple à écrire, à corriger et à réutiliser.
+- **Une mise à jour automatique de l'affichage** : lorsqu'une panne est signalée ou qu'un équipement est ajouté, le tableau de bord, les statistiques, les alertes et les notifications se mettent à jour ensemble, car ils partagent le même état géré dans `App.jsx`.
+- **Une navigation fluide** : l'application fonctionne en une seule page, sans rechargement lors du passage d'un module à l'autre.
+- **Un outil léger et répandu** : seules deux dépendances sont nécessaires (`react` et `react-dom`), et Vite assure un démarrage et une compilation rapides. React est très documenté et largement utilisé.
+- **Une évolution facile** : les données de démonstration (`data.js`) et le stockage local (`localStorage`) pourront être remplacés par une API et une base de données pour un déploiement multi-utilisateurs, sans refaire l'interface.
+
+> **Remarque** : dans cette version, l'application fonctionne entièrement dans le navigateur, sans serveur. Les données sont enregistrées localement sur l'appareil de l'utilisateur.
+## 6. Architecture du projet
 
 Le projet est organisé selon une structure React :
 
-``````
+```
 BioPrev/
 ├── index.html
 ├── package.json
@@ -96,9 +104,8 @@ BioPrev/
         ├── QRCode.jsx       QR code d'équipement
         └── Tag.jsx          étiquette d'état
 ```
-```
 
-## 6. Prérequis
+## 7. Prérequis
 
 Pour installer et exécuter le projet, il faut disposer de :
 
@@ -112,14 +119,14 @@ Téléchargement de Node.js :
 
 https://nodejs.org/
 
-## 7. Installation du projet
+## 8. Installation du projet
 
 ### Étape 1 : Télécharger le code source
 
 Cloner le dépôt GitHub :
 
 ```bash
-git clone https://github.com/amenyelbehby-ship-it/BiovprevRabta.git
+git clone https://github.com/amenyelbehy-ship-it/BioPrevRabta.git
 ```
 
 Il est également possible de télécharger le projet au format ZIP depuis GitHub.
@@ -140,7 +147,7 @@ npm install
 
 Cette commande installe les bibliothèques nécessaires au fonctionnement du projet.
 
-## 8. Lancement de l'application
+## 9. Lancement de l'application
 
 Pour démarrer l'application en mode développement, exécuter :
 
@@ -158,7 +165,7 @@ L'interface de BioPrev sera accessible localement.
 
 **Important :** le serveur doit rester actif dans le terminal pendant l'utilisation de l'application.
 
-## 9. Compilation pour la production
+## 10. Compilation pour la production
 
 Pour générer une version optimisée de l'application :
 
@@ -174,13 +181,12 @@ Pour prévisualiser cette version :
 npm run preview
 ```
 
-## 10. Accès au code source
+## 11. Accès au code source
 
 Le code source du projet est disponible publiquement sur GitHub :
+https://github.com/amenyelbehy-ship-it/BioPrevRabta.git
 
-https://github.com/amenyelbehby-ship-it/BiovprevRabta
-
-## 11. Conclusion
+## 12. Conclusion
 
 BioPrev est un projet visant à moderniser et à faciliter la gestion de la maintenance biomédicale.
 
@@ -195,3 +201,4 @@ Ce projet constitue une solution informatique destinée à améliorer le suivi d
 **Frontend :** React.js  
 **Outil de développement :** Vite  
 **Gestion du code source :** GitHub
+
